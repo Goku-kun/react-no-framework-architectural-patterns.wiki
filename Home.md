@@ -321,5 +321,5 @@ This wiki is a living document that evolves as React's rendering patterns mature
 ---
 
 **Last Updated:** November 2025
-**Maintained by:** Community contributors
+**Maintained by:** Dharma & other Community contributors
 **License:** MIT
